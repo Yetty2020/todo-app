@@ -1,0 +1,45 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+@import "tailwindcss";
+
+:root{
+    --font-primary: 'Josefin Sans', sans serif;
+    --my-color: hsl(0, 0%, 98%);
+    
+    
+     
+ --very-light-greyish-blue: hsl(236, 33%, 92%);
+ --light-greyish-blue: hsl(233, 11%, 84%);
+ --dark-greyish-blue: hsl(236, 9%, 61%);
+
+ --very-dark-grayish-blue: hsl(235, 19%, 35%);
+
+
+--very-dark-blue: hsl(235, 21%, 11%);
+ --very-dark-desaturated-blue: hsl(235, 24%, 19%);
+ --light-greyish-blue: hsl(234, 39%, 85%);
+ --light-greyish-blue-hover: hsl(236, 33%, 92%);
+ --dark-greyish-blue: hsl(234, 11%, 52%);
+ --very-Dark-Grayish-Blue: hsl(233, 14%, 35%);
+ --very-very-Dark-Grayish-Blue: hsl(237, 14%, 26%)  ; 
+        
+}
+
+   
+
+
+
+
+ body{
+    font-family: var(--font-primary)
+ }
+            
+    
+                
+            
+        
+        
+    
+   
